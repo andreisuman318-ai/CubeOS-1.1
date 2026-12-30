@@ -1,0 +1,3 @@
+This is a system based on Debian 13 XFCE! It is the second version of this distro, as the first one was a failure! It was created by the company Cube Inc and Linux Lover!             
+
+                                                                                                      Respectfully, Cube Inc and Linux Lover
